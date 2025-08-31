@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+    />
+  </head>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 30px 40px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      background: none;
+      z-index: 999;
+    }
+
+    .logo img {
+      height: 30px;
+      width: 100%;
+    }
+
+    .navbar-nav a {
+      margin: 0 30px;
+      text-decoration: none;
+      color: #000000;
+      font-weight: 500;
+      transition: all 0.3s ease-in-out;
+    }
+
+    .navbar-nav a:hover {
+      transform: scale(1.1);
+    }
+
+    .navbar-nav {
+      display: flex;
+      gap: 33px;
+      padding: 17px 17px;
+      margin-left: 30%;
+      border-radius: 60px;
+      box-shadow: 0 8px 7px rgba(0, 0, 0, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.57);
+      background-color: rgba(255, 255, 255, 0.4);
+      backdrop-filter: blur(2px);
+      -webkit-backdrop-filter: blur(2px);
+    }
+
+    .navbar-extras #menu {
+      display: none;
+    }
+
+    .navbar-extras #cart {
+      padding: 17px 19px;
+      border-radius: 100%;
+      box-shadow: 0 8px 7px rgba(0, 0, 0, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.57);
+      background-color: rgba(255, 255, 255, 0.4);
+    }
+
+    #home {
+      background-image: url(properties/spcr.png);
+      background-size: cover;
+      background-position: center;
+      background-color: #000000;
+      opacity: 0.9;
+      min-height: 100vh;
+      border-bottom-left-radius: 20px;
+      border-bottom-right-radius: 20px;
+      filter: drop-shadow(0 2px 10px rgba(0, 0, 0, 0.45));
+    }
+  </style>
+  <body>
+    <nav>
+      <div class="logo">
+        <img src="properties/spaceur logo.png" alt="spaceur" />
+      </div>
+      <div class="navbar-nav">
+        <a href="#">Home</a>
+        <a href="#">T-shirt</a>
+        <a href="#">Jacket</a>
+      </div>
+      <div class="navbar-extras">
+        <a href="#" id="cart"><i class="fa-solid fa-cart-shopping"></i></a>
+        <a href="#" id="menu"><i class="fa-solid fa-bars"></i></a>
+      </div>
+    </nav>
+    <section class="home" id="home"></section>
+  </body>
+</html>
